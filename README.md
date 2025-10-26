@@ -2,7 +2,9 @@
 
 ## 📋 Overview
 
-This repository contains a small FastAPI web application created for the GoIT Full Stack Python course. The app serves a simple HTML page, static files and exposes a healthcheck endpoint which verifies the database connection.
+This repository contains a small FastAPI web application and config to run this application in containers. The app serves a simple HTML page, static files and exposes a healthcheck endpoint which verifies the database connection.
+
+Note: the application source code is located in the `app/` directory.
 
 ## Run with Docker
 
